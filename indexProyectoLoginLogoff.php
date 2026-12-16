@@ -4,7 +4,9 @@
  * @since: 10/12/2026
  * Proyecto Login Logoff Tema 6.
  */
-
+//
+require 'config/configDB00';
+require_once 'core/231018libreriaValidacion.php';
 // Se comprueba si existe la cookie que almacena el idioma de la aplicación.
 // Si todavía no existe o contiene un idioma no admitido,
 // se inicializa con español como idioma por defecto.
