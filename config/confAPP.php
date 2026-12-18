@@ -1,6 +1,6 @@
         <?php
         /**
-        * @since 016/12/2026
+        * @since 16/12/2026
         * Configuración de la aplicación LoginLogoff utilizando MVC.
         * Relaciona el nombre de cada página con su controlador, su vista y su título.
         * Las rutas son relativas a indexLoginLogoff.php, porque todo se ejecuta desde él.
