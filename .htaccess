@@ -3,4 +3,4 @@ ErrorDocument 403 /error/403.html
 # Directiva para redireccion e errores
 DirectoryIndex indexProyectoLoginLogoff.php
 #Prohibe el acceso a listado del contenido,redirige a error 403 si si intenta acceder
-Options - Indexes
+Options -Indexes
